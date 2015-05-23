@@ -8,3 +8,5 @@ These findings motivate this master thesis. We aim to take advantage of a softwa
 
 Combining data from a static syntax change analysis between different versions of a program with execution traces from these versions, the main contribution of our work is the research tool _jHisteg_ which is capable of approximating the impact of source code modifications between different versions of a program. Outputting an ordered list of targets for an automated test generator, _jHisteg_ can be used to guide test generation
 towards those sections of the code that have shown the gravest behavioral changes.
+
+For more information, please consult the thesis document inside the main directory of this repository.
